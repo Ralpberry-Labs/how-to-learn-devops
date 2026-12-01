@@ -1,0 +1,6 @@
+title: "How to Learn DevOps: The Complete 2027 Roadmap (Zero to Job-Ready)"
+description: "How to learn DevOps in 2027: a free staged roadmap covering Linux, networking, Git, Python, Docker, CI/CD, AWS, Terraform, Kubernetes, observability, DevSecOps and SRE, with time estimates, best resources, certifications and portfolio projects."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

@@ -1,0 +1,23 @@
+{
+  "description": "How to learn DevOps in 2027: a free staged roadmap covering Linux, networking, Git, Python, Docker, CI/CD, AWS, Terraform, Kubernetes, observability, DevSecOps and SRE, with time estimates, best resources, certifications and portfolio projects.",
+  "topics": [
+    "devops",
+    "devops-roadmap",
+    "learn-devops",
+    "kubernetes",
+    "docker",
+    "terraform",
+    "ci-cd",
+    "sre",
+    "cloud",
+    "linux",
+    "platform-engineering",
+    "observability",
+    "roadmap",
+    "aws",
+    "python",
+    "self-hosted",
+    "computer-science"
+  ],
+  "pages": true
+}
